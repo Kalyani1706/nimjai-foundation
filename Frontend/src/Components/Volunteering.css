@@ -1,0 +1,194 @@
+/* Page Wrapper */
+.volunteer-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 115, 230, 0.15);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.page-title {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  background:blueviolet;
+  border-radius: 20%;
+  color:white;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Form Styling */
+.volunteer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.volunteer-form input,
+.volunteer-form textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #d6e4f0;
+  font-size: 14px;
+  outline: none;
+  background: #f9fcff;
+  transition: all 0.3s ease;
+}
+
+.volunteer-form input:focus,
+.volunteer-form textarea:focus {
+  border-color:darkmagenta;
+  background: #ffffff;
+  box-shadow:plum;
+}
+
+textarea {
+  resize: none;
+}
+
+/* Error Messages */
+.error-text {
+  color: #ff4d4d;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Checkbox Section */
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f3f9ff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #d6e4f0;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checkbox-item:hover {
+  background: #e3f3ff;
+}
+
+/* Preset Amount Buttons */
+.preset-amounts {
+  display: flex;
+  gap: 10px;
+}
+
+.preset-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  color: white;
+  background-color:  blueviolet;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.preset-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.preset-btn.active {
+  box-shadow: 0 0 0 3px white, 0 0 0 5px #00aaff;
+}
+
+/* Submit Button */
+.submit-btn {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  font-size: 16px;
+  color: white;
+  background:  blueviolet;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 115, 230, 0.2);
+}
+
+.popup-box h3 {
+  color:blue;
+  margin-bottom: 10px;
+}
+
+.popup-box button {
+  margin-top: 14px;
+  padding: 10px 20px;
+  background:plum;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.popup-box button:hover {
+  opacity: 0.85;
+}
+
+/* QR Code Image */
+.popup-box img {
+  max-width: 230px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 3px solid #f1f1f1;
+}

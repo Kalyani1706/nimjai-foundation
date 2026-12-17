@@ -1,0 +1,28 @@
+ /* Footer */
+    .footerall {
+      background-color: #6a1b9a;
+      color: #ffffff;
+      text-align: center;
+      padding: 35px 20px;
+      margin-top: 50px;
+      font-size: 14px;
+ 
+    }
+
+    .footerall a {
+      color: #fbc02d;
+      
+    }
+
+    .footerall a:hover {
+      text-decoration: underline;
+    }
+
+    .social {
+      display: inline-flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 6px 0;
+    
+    }

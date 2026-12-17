@@ -1,0 +1,125 @@
+.realhero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 25px;
+  text-align: center;
+  background: linear-gradient(135deg, #6A5ACD 0%, #8A2BE2 65%);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading Animation */
+.realhero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 14px;
+  font-weight: 700;
+  max-width: 860px;
+  line-height: 1.1;
+  text-shadow: 0 5px 18px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 0.9s forwards ease-out;
+}
+.typing-text {
+  max-width: 720px;
+  width: 100%; /* ✅ Effect ki width full container tak */
+  font-size: 1.1rem;
+  margin-bottom: 28px;
+  line-height: 1.5;
+  white-space: nowrap; /* ✅ Ek hi line me rakhe typing effect */
+  overflow: hidden;
+  display: block; /* ✅ Inline-block se block display kiya */
+  border-right: 2px solid rgba(255, 255, 255, 0.7);
+  animation: typing 4.5s steps(80, end) 0.9s forwards, blink 0.8s step-end infinite;
+}
+
+/* Typing effect keyframes */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Cursor blink */
+@keyframes blink {
+  0%, 50%, 100% { border-color: transparent; }
+  25%, 75% { border-color: rgba(255, 255, 255, 0.7); }
+}
+
+/* CTA Buttons */
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1 2s forwards ease-out; /* Delayed after typing finishes */
+}
+
+/* Button Styling - Premium Look */
+.btn-home {
+  display: inline-block;
+  padding: 12px 26px;
+  background: linear-gradient(45deg, #FFB6C1, #FF69B4);
+  color: #3A0F4A;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+}
+
+.btn-home:hover,
+.btn-home:focus {
+  background: linear-gradient(45deg, #FFB6C1, #FF69B4);
+  color: #3A0F4A;
+  transform: translateY(-3px) scale(1.07);
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.6),
+              0 0 20px rgba(255, 182, 193, 0.4);
+}
+
+/* Shine effect */
+.btn-home::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+}
+
+.btn-home:hover::after {
+  left: 130%;
+}
+
+/* Fade-up animation for heading & buttons */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .realhero h1 {
+    font-size: 2.2rem;
+  }
+  .typing-text {
+    font-size: 1rem;
+  }
+}

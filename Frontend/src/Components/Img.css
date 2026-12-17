@@ -1,0 +1,45 @@
+.hero {
+      height: 300px;
+      background-image: url('nimjai-foundation2.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: #8509C8;
+      color: #ffffff;
+      padding: 80px 20px 100px;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(62, 15, 82, 0.35);
+      backdrop-filter: brightness(0.9);
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      line-height: 1.1;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      margin: 12px 0 0;
+      font-size: 1.1rem;
+      font-weight: 500;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }

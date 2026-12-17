@@ -1,0 +1,239 @@
+/* Login.css */
+
+.wrapper-class {
+  background-color: #f5f0eb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 40px 20px;
+}
+
+/* Main container */
+.wrapper {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  background-color: white; /* White background */
+  border: 1px solid #ddd; /* Soft border */
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(106, 27, 154, 0.15); /* Softer, premium shadow */
+}
+
+/* Left section */
+.left {
+  flex: 1;
+  background: linear-gradient(135deg, #6A5ACD 0%, #8A2BE2 65%);
+  padding: 40px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left .logo-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.left .logo-row img {
+  width: 50px;
+  height: auto;
+}
+
+.left h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.left .note {
+  font-size: 0.9rem;
+  margin-top: auto;
+  opacity: 0.85;
+}
+
+/* Right section */
+.right {
+  flex: 1;
+  padding: 40px;
+  background-color: white; /* White form background */
+}
+
+/* Tabs */
+.tab-buttons {
+  display: flex;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #eee;
+}
+
+.tab-buttons button {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 1rem;
+  font-weight: bold;
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  color: blueviolet;
+}
+
+.tab-buttons button.active {
+  border-color: purple;
+  color: darkorchid;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: purple;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.field input {
+  padding: 10px;
+  border: 1px solid #ccc; /* Input border */
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+  background-color: #fff;
+}
+
+.field input:focus {
+  border-color: purple;
+  box-shadow: 0 0 5px rgba(128, 0, 128, 0.4);
+}
+
+/* Buttons */
+.btn {
+  padding: 12px;
+  background-color: darkviolet;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: violet;
+  transform: translateY(-2px);
+}
+
+/* Notices */
+.notice {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.notice.success {
+  background-color: #e0f6e9;
+  color: #256029;
+  border: 1px solid #a0d5b5;
+}
+
+.notice.error {
+  background-color: #fbeaea;
+  color: #8b0000;
+  border: 1px solid #e0b4b4;
+}
+
+.error {
+  font-size: 0.85rem;
+  color: #d8000c;
+  margin-top: 5px;
+}
+
+/* Links */
+.small-text {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  color: violet;
+}
+
+.link {
+  color: purple;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+.password-field {
+  position: relative;
+}
+
+.password-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input input {
+  width: 100%;
+  padding: 10px 40px 10px 10px; /* space for the eye icon */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.password-input input:focus {
+  border-color: purple;
+  box-shadow: 0 0 6px rgba(128, 0, 128, 0.4);
+}
+
+.toggle-btn {
+  height:20px;
+  width:20px;
+  position: absolute;
+  right: 12px;
+  margin-top:-13px;
+  margin-left: 80px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #888;
+  transition: color 0.2s ease, transform 0.1s ease;
+  user-select: none;
+}
+
+.toggle-btn:hover {
+  color: purple;
+  transform: scale(1.1);
+}

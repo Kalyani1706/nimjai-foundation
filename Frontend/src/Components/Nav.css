@@ -1,0 +1,181 @@
+/* === Navbar Container === */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  background: linear-gradient(135deg, #4B0082 0%, #6A5ACD 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 30px -5px rgba(75, 0, 130, 0.35);
+  z-index: 20;
+  border-bottom: 4px solid #D291BC;
+  gap: 8px;
+  transition: padding 0.3s ease, background 0.3s ease;
+  animation: navbar-slide-down 0.6s ease forwards;
+}
+
+/* Entrance animation */
+@keyframes navbar-slide-down {
+  0% { transform: translateY(-100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* === Logo Styling === */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo img {
+  height: 50px;
+  border-radius: 5px;
+  object-fit: cover;
+  background: #ffffff;
+  padding: 4px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+.logo img:hover {
+  transform: rotate(-2deg) scale(1.05);
+}
+.logo span {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #E1BEE7, #FFB6C1);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  white-space: nowrap;
+  animation: fade-in 1s ease forwards;
+}
+
+/* Fade-in for text/logo */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* === Navigation Links === */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-links a {
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  position: relative;
+  color: #F3E8FF;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 70%;
+  height: 2px;
+  background: #FFB6C1;
+  transition: transform 0.3s ease;
+}
+.nav-links a:hover,
+.nav-links a:focus {
+  background-color: rgba(255, 182, 193, 0.15);
+  transform: translateY(-1px);
+}
+.nav-links a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+.nav-links a:focus-visible {
+  box-shadow: 0 0 0 3px rgba(255, 182, 193, 0.8);
+}
+
+/* === User Badge === */
+.user-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f2f2f2;
+  padding: 4px 8px;
+  border-radius: 999px;
+  animation: fade-in 0.6s ease forwards;
+}
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #6c5ce7;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+.avatar:hover {
+  box-shadow: 0 0 8px rgba(108, 92, 231, 0.6);
+  transform: scale(1.05);
+}
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+.email {
+  font-size: 0.8rem;
+}
+
+/* === Mobile Menu Toggle === */
+.menu-toggle {
+  display: none;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.menu-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #fff;
+  margin: 4px 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+/* Animated hamburger to X */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(6px);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-6px);
+}
+
+/* === Responsive Styling === */
+@media (max-width: 768px) {
+  .menu-toggle { display: block; }
+  .nav-links {
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: linear-gradient(135deg, #4B0082 0%, #6A5ACD 100%);
+    width: 200px;
+    padding: 16px;
+    border-radius: 0 0 0 12px;
+    box-shadow: -4px 4px 15px rgba(0, 0, 0, 0.2);
+    transform: translateX(100%);
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+  .nav-links.active {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
